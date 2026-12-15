@@ -43,11 +43,32 @@ Suggested board workflow: **Backlog > To Do > In Progress > Done**. The board's 
 - GitHub repository, pull requests, code reviews and GitHub Actions CI
 - Backend and hosting provider: to be selected
 
-**Development status:** The source application, automated CI and public deployment are not yet established. The GitHub issues and project board represent planning, not completed functionality.
+**Development status:** Initial Expo source code, onboarding UI, checklist rules, draft guide views, unit tests and a GitHub Actions workflow have been committed. Dependency installation, CI execution, browser/device checks, source verification and public deployment are still pending.
 
 ## Development setup
 
-The Expo application has not been initialized in this repository yet. Add verified installation, testing, local run and deployment commands after implementation begins.
+The source is configured for Expo SDK 58 and Node.js 22.13 or newer.
+
+```bash
+git clone https://github.com/Mohamed7422/ankora.git
+cd ankora
+npm install
+npm run web
+```
+
+Other useful commands:
+
+```bash
+npm test
+npm run typecheck
+npm run build:web
+npm run android
+npm run ios
+```
+
+The CI workflow runs tests, TypeScript checking, and a web export. A public deployment has not been configured. If dependency versions cause an installation warning, use `npx expo install --fix` to align packages with Expo SDK 58 and record the result in the repository.
+
+See [implementation status](docs/implementation-status.md) for what is implemented and what remains unverified.
 
 ## Legal guidance, quality and privacy
 
